@@ -81,7 +81,7 @@ class ApiClient(
         }
 }
 
-private const val BASE_URL = "https://api.jikan.moe/v4/"
+private const val BASE_URL = "http://10.0.2.2:8080/v4/"
 private const val TIMEOUT_MILLIS = 10_000L
 private const val INTERVALO_MILLIS = 1_100L
 private const val MAX_REINTENTOS = 2
